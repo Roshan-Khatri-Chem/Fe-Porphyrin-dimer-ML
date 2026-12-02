@@ -1,0 +1,6 @@
+Model,Fold,Train_MAE,Train_R2,Val_MAE,Val_R2,Test_MAE,Test_R2,Best_Params
+RF,1,0.11707433559356394,0.9639320559210682,0.26121867645642227,0.8378182740562731,0.24970885463760856,0.8247330768346459,"{'regressor__max_depth': None, 'regressor__min_samples_leaf': 2, 'regressor__min_samples_split': 2, 'regressor__n_estimators': 800}"
+RF,2,0.11706814380377134,0.9642544820279881,0.23597065967152014,0.8611313574923631,0.2585803048699717,0.824977673702086,"{'regressor__max_depth': None, 'regressor__min_samples_leaf': 2, 'regressor__min_samples_split': 2, 'regressor__n_estimators': 800}"
+RF,3,0.11913433961504655,0.9634788483523468,0.24112527743916862,0.8527580323223442,0.24285512683083219,0.8315104950709971,"{'regressor__max_depth': None, 'regressor__min_samples_leaf': 2, 'regressor__min_samples_split': 2, 'regressor__n_estimators': 800}"
+RF,4,0.11522018024166576,0.965058471487898,0.23753575235947147,0.8463134674218737,0.2509224712718797,0.8228993308644826,"{'regressor__max_depth': None, 'regressor__min_samples_leaf': 2, 'regressor__min_samples_split': 2, 'regressor__n_estimators': 800}"
+RF,5,0.11843921613525674,0.9638266816965997,0.25218696939604895,0.8460195460663019,0.25684841060514396,0.8190908455687305,"{'regressor__max_depth': None, 'regressor__min_samples_leaf': 2, 'regressor__min_samples_split': 2, 'regressor__n_estimators': 800}"

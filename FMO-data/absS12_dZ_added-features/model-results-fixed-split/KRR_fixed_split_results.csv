@@ -1,0 +1,6 @@
+Model,Fold,Train_MAE,Train_R2,Val_MAE,Val_R2,Test_MAE,Test_R2,Best_Params
+KRR,1,0.24273564675008233,0.9198651393665846,0.33475174730412,0.8334477741424351,0.317393950659897,0.869051259930012,"{'regressor__model__alpha': np.float64(0.1), 'regressor__model__gamma': np.float64(0.1), 'regressor__model__kernel': 'rbf'}"
+KRR,2,0.2397962578416657,0.9253034447705392,0.3430389678419759,0.8292111549090185,0.3234231985290137,0.8594940228106233,"{'regressor__model__alpha': np.float64(0.1), 'regressor__model__gamma': np.float64(0.1), 'regressor__model__kernel': 'rbf'}"
+KRR,3,0.24866157494113553,0.9174339921806312,0.29117882813462886,0.8758598458014989,0.312003175598338,0.8710553216887453,"{'regressor__model__alpha': np.float64(0.1), 'regressor__model__gamma': np.float64(0.1), 'regressor__model__kernel': 'rbf'}"
+KRR,4,0.2509918546509938,0.9144851249904368,0.2925417751588583,0.8869738164843403,0.3164490241944097,0.8728962082276834,"{'regressor__model__alpha': np.float64(0.1), 'regressor__model__gamma': np.float64(0.1), 'regressor__model__kernel': 'rbf'}"
+KRR,5,0.24645592478980516,0.9181167666400116,0.3053735478692274,0.8745197862930195,0.3184284557121084,0.8691340205569372,"{'regressor__model__alpha': np.float64(0.1), 'regressor__model__gamma': np.float64(0.1), 'regressor__model__kernel': 'rbf'}"

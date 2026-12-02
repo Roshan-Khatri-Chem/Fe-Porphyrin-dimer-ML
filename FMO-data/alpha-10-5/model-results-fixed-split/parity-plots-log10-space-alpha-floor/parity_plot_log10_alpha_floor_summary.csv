@@ -1,0 +1,5 @@
+Model,Alpha_Shift_eV,Log10_Alpha,Axis_Start_Log10,Axis_End_Log10,N_pred_floor_train,N_pred_floor_test,Train_MAE_log10,Train_R2_log10,Test_MAE_log10,Test_R2_log10,Parity_Plot_Path
+KRR,1e-05,-5.0,-6.0,0.0,2,4,0.24688746768957298,0.9033092170265763,0.31963112891346007,0.8268663151897241,../four-model/FMO-data/alpha-10-5/model-results-fixed-split/parity-plots-log10-space-alpha-floor/KRR_parity_log10_alpha_floor_fixed_axis.png
+SVM,1e-05,-5.0,-6.0,0.0,3,2,0.24716941260192393,0.8802312609743156,0.3067179203940892,0.827527175301902,../four-model/FMO-data/alpha-10-5/model-results-fixed-split/parity-plots-log10-space-alpha-floor/SVM_parity_log10_alpha_floor_fixed_axis.png
+RF,1e-05,-5.0,-6.0,0.0,0,0,0.13290605683776333,0.9688327918859273,0.2885859573937732,0.8589777676314899,../four-model/FMO-data/alpha-10-5/model-results-fixed-split/parity-plots-log10-space-alpha-floor/RF_parity_log10_alpha_floor_fixed_axis.png
+XGB,1e-05,-5.0,-6.0,0.0,0,0,0.12558717762449337,0.9733864187083173,0.3016892779097531,0.8524409722827992,../four-model/FMO-data/alpha-10-5/model-results-fixed-split/parity-plots-log10-space-alpha-floor/XGB_parity_log10_alpha_floor_fixed_axis.png
